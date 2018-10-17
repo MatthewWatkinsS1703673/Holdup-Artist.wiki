@@ -8,9 +8,13 @@ The first player plays the game in virtual reality, and is known as “The Thief
 Ideas for actual character design? Generic and "stealthy?"
 ### Player Two - "The Director"
 The second player plays the game using the tablet companion app, and is known as "The Director".
+
+No character model is present within the game, and therefore they will not have a specific design.
 ## NPCs
 ### Security Guards
+Gameplay-focused description
 
+Character design-focused description
 # Story
 
 # Theme
