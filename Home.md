@@ -1,3 +1,4 @@
+![Logo Placeholder](notarealimage.png)
 # What is Hold-up Artist?
 
 Stealth VR game using multiplayer elements.
