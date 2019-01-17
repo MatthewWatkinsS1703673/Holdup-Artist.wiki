@@ -32,6 +32,7 @@ Character design-focused description
 ## Progression
 
 # Art Style
+Giant cop VR
 
 ## Level Design
 
