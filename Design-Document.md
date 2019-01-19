@@ -14,7 +14,9 @@ No character model is present within the game, and therefore they will not have 
 ### Security Guards
 Gameplay-focused description
 
-Character design-focused description
+The guards' character model was designed to be physically imposing as to not only make appear at first glance a threat to the player, but also to make spotting them easier so the player will be able to plan accordingly to stealthily move through the level.
+Another reason for the guard character model to be so large is to try and keep to the decided art direction of low-poly cartoon aesthetics. 
+![Design for guard character](https://github.com/MatthewWatkinsS1703673/Holdup-Artist/blob/master/Concept%20Art/Guard%20Character%20Concept%20Art.png?raw=true)
 # Story
 
 # Theme
@@ -32,7 +34,11 @@ Character design-focused description
 ## Progression
 
 # Art Style
-Giant cop VR
+
+One of the inspirations for the art style of the game is "Giant Cop VR".
+Another inspiration is from the game "Job Simulator".
+
+A recurring theme throughout the inspiration of the art style is that the models generally have low poly counts, which will help performance of the game, which is a genuine concern with the resource intensive nature of first person virtual reality games.
 
 ## Level Design
 
