@@ -18,8 +18,7 @@ The guards' character model was designed to be physically imposing as to not onl
 Another reason for the guard character model to be so large is to try and keep to the decided art direction of low-poly cartoon aesthetics. 
 ![Design for guard character](https://github.com/MatthewWatkinsS1703673/Holdup-Artist/blob/master/Concept%20Art/Guard%20Character%20Concept%20Art.png?raw=true)
 # Story
-
-# Theme
+The story of the game is that the VR player, Vee has be contacted by a Mafia boss to steal a painting, and they will be assisted by their long-term sidekick and hacker friend known simply as "R".
 
 # Gameplay
 The player in VR will move through a method of teleportation which uses stamina, this decision was made to try and mitigate motion sickness, which is especially prevalent when smoothly moving in VR games, however, the player should have the freedom to move in whatever space they have cleared for VR play.
@@ -32,9 +31,10 @@ The game will require certain skills from both players, primarily, for both play
 In vaguer terms, it is assumed that both players have at least played other stealth video games before.
 
 ## Game Mechanics
+The main game mechanic stems from the VR player avoiding detection from the AI guards, the second player must help the VR player locate and steal the target painting.
 
 ## Interactable Items
-The player in VR will need to be able to interact with and carry an artefact, in the form of a painting to complete their objective.
+The player in VR will need to be able to interact with and carry paintings, in the form of a painting to complete their objective.
 One concept which may or may not enter the final game is the player in VR may be able to interact with a weapon to attack guards if and when they are spotted.
 
 # Art Style
@@ -47,7 +47,4 @@ Another inspiration is from the game "Job Simulator".
 A recurring theme throughout the inspiration of the art style is that the models generally have low poly counts, which will help performance of the game, which is a genuine concern with the resource intensive nature of first person virtual reality games.
 
 ## Level Design
-
-One inspiration for the level design is from the level "Paris" in Hitman (2016) and Hitman 2 (2018). 
-
-## Sound Design
+The level should take place entirely within an art museum. One inspiration for the level design is from the level "Paris" in Hitman (2016) and Hitman 2 (2018). 
