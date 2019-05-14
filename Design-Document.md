@@ -24,7 +24,7 @@ The story of the game is that the VR player, Vee has be contacted by a Mafia bos
 The player in VR will move through a method of teleportation which uses stamina, this decision was made to try and mitigate motion sickness, which is especially prevalent when smoothly moving in VR games, however, the player should have the freedom to move in whatever space they have cleared for VR play.
 
 ## Objectives
-The primary objective of the game will be for the player in VR to find, steal and extract an artefact which is guarded in a museum, secondary objectives would involve not being spotted by AI guards. The tablet player's primary objective is to help guide the player in VR to their objective.
+The primary objective of the game will be for the player in VR to find, steal and extract a painting which is guarded in a museum, secondary objectives would involve not being spotted by AI guards. The tablet player's primary objective is to help guide the player in VR to their objective.
 ## User Skills
 The game will require certain skills from both players, primarily, for both players communication will be very important and a player's ability to clearing convey information to the other player will have a significant effect on gameplay. The player in VR will also need to have good observation skills.
 
