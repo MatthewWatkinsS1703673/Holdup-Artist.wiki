@@ -6,7 +6,7 @@ This game design document describes the details for Hold-up Artist, a multiplaye
 The first player plays the game in virtual reality, and is known as “The Thief”.
 
 Ideas for actual character design? Generic and "stealthy?"
-### Player Two - "The Director"
+### Player Two - "The Director" or "R"
 The second player plays the game using the tablet companion app, and is known as "The Director".
 
 No character model is present within the game, and therefore they will not have a specific design.
@@ -41,8 +41,7 @@ One concept which may or may not enter the final game is the player in VR may be
 ![](https://github.com/MatthewWatkinsS1703673/Holdup-Artist/blob/master/Concept%20Art/Moodboard%20Art.png?raw=true)
 The Art Style of the game will cartoony and low-poly, the environment of the game will be within a Victorian/Beaux-Arts style museum.
 
-One of the inspirations for the art style of the game is "Giant Cop VR".
-Another inspiration is from the game "Job Simulator".
+One of the inspirations for the art style of the game is "Giant Cop VR". Another inspiration is from the game "Job Simulator".
 
 A recurring theme throughout the inspiration of the art style is that the models generally have low poly counts, which will help performance of the game, which is a genuine concern with the resource intensive nature of first person virtual reality games.
 
